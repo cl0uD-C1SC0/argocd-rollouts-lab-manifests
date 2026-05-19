@@ -1,0 +1,2 @@
+# argorollouts-lab-manifests
+Repositório para utilizar como TEMPLATE do ArgoRollouts Sandbox LAB
